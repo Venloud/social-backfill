@@ -14,11 +14,12 @@
     "scheduled": {
       "completed_ids": [],
       "fresh_ids": [],
-      "next_old_at": 1796564514.3303137,
+      "next_old_at": 1796592611.1775715,
       "run_completed": {
         "47579191660": [],
         "47605682699": [],
-        "47655138498": []
+        "47655138498": [],
+        "47704221304": []
       },
       "status": "running",
       "target": 20,
@@ -36,7 +37,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T13:28:54Z",
+  "updated_at": "2026-12-06T21:30:11Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
