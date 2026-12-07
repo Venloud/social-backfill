@@ -14,16 +14,13 @@
     "scheduled": {
       "completed_ids": [],
       "fresh_ids": [],
-      "next_old_at": 1796593413.9366174,
+      "next_old_at": 1796612071.4900193,
       "run_completed": {
-        "47579191660": [],
-        "47605682699": [],
-        "47655138498": [],
-        "47704221304": []
+        "47738598662": []
       },
       "status": "running",
       "target": 20,
-      "window_started": 1796511097.2992358
+      "window_started": 1796612071.4900146
     }
   },
   "publish_pacing": {
@@ -37,7 +34,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T21:30:33Z",
+  "updated_at": "2026-12-07T02:54:31Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
