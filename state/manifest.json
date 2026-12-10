@@ -37,7 +37,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T03:44:09Z",
+  "updated_at": "2026-12-10T03:44:16Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -16095,12 +16095,18 @@
         },
         "youtube": {
           "attempts": 1,
+          "cover": {
+            "asset": "/home/runner/work/social-backfill/social-backfill/media/covers/7717374880605392141.jpg",
+            "status": "set"
+          },
+          "format": "original MP4",
           "last_error": null,
-          "published_at": null,
-          "remote_id": null,
+          "privacy": "public",
+          "published_at": "2026-12-10T03:44:16Z",
+          "remote_id": "ACTws9N8wHI",
           "started_at": "2026-12-10T03:44:09Z",
-          "status": "publishing",
-          "url": null
+          "status": "published",
+          "url": "https://youtube.com/shorts/ACTws9N8wHI"
         }
       },
       "media": {
