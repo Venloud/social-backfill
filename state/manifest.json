@@ -35,11 +35,11 @@
     },
     "youtube": {
       "last_source_account": "primary",
-      "next_attempt_at": 1796895849.9747567
+      "next_attempt_at": 1797120590.620533
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T18:09:49Z",
+  "updated_at": "2026-12-12T18:09:50Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -16178,11 +16178,12 @@
           "status": "pending"
         },
         "youtube": {
-          "attempts": 0,
+          "attempts": 1,
           "last_error": null,
           "published_at": null,
           "remote_id": null,
-          "status": "pending",
+          "started_at": "2026-12-12T18:09:50Z",
+          "status": "publishing",
           "url": null
         }
       },
