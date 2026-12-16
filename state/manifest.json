@@ -51,7 +51,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-16T22:38:44Z",
+  "updated_at": "2026-12-16T22:39:19Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -17694,11 +17694,11 @@
       "destinations": {
         "instagram": {
           "attempts": 1,
-          "last_error": null,
+          "last_error": "resumable upload failed: HTTPError: HTTP Error 400: Bad Request",
           "published_at": null,
           "remote_id": null,
           "started_at": "2026-12-16T22:38:44Z",
-          "status": "publishing",
+          "status": "failed",
           "url": null
         },
         "snapchat": {
