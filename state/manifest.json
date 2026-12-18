@@ -47,7 +47,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:20:31Z",
+  "updated_at": "2026-12-18T05:20:33Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -12533,13 +12533,22 @@
         }
       },
       "media": {
-        "attempts": 60,
-        "downloaded_at": null,
-        "info": null,
-        "last_error": "ERROR: [TikTok] 7700722724196388110: Your IP address is blocked from accessing this post",
-        "path": null,
-        "status": "failed",
-        "validated": false
+        "attempts": 61,
+        "downloaded_at": "2026-12-18T05:20:32Z",
+        "info": {
+          "audio": true,
+          "audio_codec": "aac",
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": 11.47,
+          "height": 1280,
+          "size_bytes": 719686,
+          "video_codec": "hevc",
+          "width": 720
+        },
+        "last_error": null,
+        "path": "media/7700722724196388110.mp4",
+        "status": "ready",
+        "validated": true
       },
       "source": {
         "account": "primary",
