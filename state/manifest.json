@@ -45,7 +45,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:00:41Z",
+  "updated_at": "2026-12-19T23:00:46Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -18728,13 +18728,22 @@
         }
       },
       "media": {
-        "attempts": 0,
-        "downloaded_at": null,
-        "info": null,
+        "attempts": 1,
+        "downloaded_at": "2026-12-19T23:00:45Z",
+        "info": {
+          "audio": true,
+          "audio_codec": "aac",
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": 104.0,
+          "height": 1024,
+          "size_bytes": 3046228,
+          "video_codec": "h264",
+          "width": 576
+        },
         "last_error": null,
-        "path": null,
-        "status": "pending",
-        "validated": false
+        "path": "media/7720777510094507277.mp4",
+        "status": "ready",
+        "validated": true
       },
       "source": {
         "account": "primary",
