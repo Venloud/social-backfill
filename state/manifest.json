@@ -12,13 +12,17 @@
       "target": 20
     },
     "scheduled": {
-      "completed_ids": [],
+      "completed_ids": [
+        "7721253602760674574"
+      ],
       "fresh_ids": [
         "7721454048024513805"
       ],
-      "next_old_at": 1797792705.9562757,
+      "next_old_at": 1797793542.3706887,
       "run_completed": {
-        "50665680479": []
+        "50665680479": [
+          "7721253602760674574"
+        ]
       },
       "status": "running",
       "target": 20,
@@ -36,7 +40,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:52:41Z",
+  "updated_at": "2026-12-20T18:52:42Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
