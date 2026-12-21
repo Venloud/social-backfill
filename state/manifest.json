@@ -47,7 +47,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:34:38Z",
+  "updated_at": "2026-12-21T01:34:41Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -19269,13 +19269,22 @@
         }
       },
       "media": {
-        "attempts": 0,
-        "downloaded_at": null,
-        "info": null,
+        "attempts": 1,
+        "downloaded_at": "2026-12-21T01:34:40Z",
+        "info": {
+          "audio": true,
+          "audio_codec": "aac",
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": 48.272,
+          "height": 1024,
+          "size_bytes": 1550155,
+          "video_codec": "h264",
+          "width": 576
+        },
         "last_error": null,
-        "path": null,
-        "status": "pending",
-        "validated": false
+        "path": "media/7721257791054204174.mp4",
+        "status": "ready",
+        "validated": true
       },
       "source": {
         "account": "primary",
@@ -19426,7 +19435,8 @@
           "last_error": null,
           "published_at": null,
           "remote_id": null,
-          "status": "pending"
+          "status": "pending",
+          "url": null
         },
         "snapchat": {
           "attempts": 0,
@@ -19440,7 +19450,8 @@
           "last_error": null,
           "published_at": null,
           "remote_id": null,
-          "status": "pending"
+          "status": "pending",
+          "url": null
         }
       },
       "media": {
