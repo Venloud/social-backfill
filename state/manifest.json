@@ -54,7 +54,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:55:19Z",
+  "updated_at": "2026-12-21T07:55:58Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -19335,12 +19335,18 @@
       "destinations": {
         "instagram": {
           "attempts": 1,
+          "cover": {
+            "asset": "media/covers/7721454048024513805.jpg",
+            "source": "tiktok_original",
+            "status": "requested"
+          },
+          "format": "h264 (original)",
           "last_error": null,
-          "published_at": null,
-          "remote_id": null,
+          "published_at": "2026-12-21T07:55:58Z",
+          "remote_id": "17870911332679519",
           "started_at": "2026-12-21T07:55:19Z",
-          "status": "publishing",
-          "url": null
+          "status": "published",
+          "url": "https://www.instagram.com/reel/DhM_YUzKs_y/"
         },
         "snapchat": {
           "attempts": 0,
