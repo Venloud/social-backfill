@@ -42,7 +42,7 @@
   "publish_pacing": {
     "instagram": {
       "last_source_account": "primary",
-      "next_attempt_at": 1798130580.2122083
+      "next_attempt_at": 1798149171.8795185
     },
     "youtube": {
       "last_source_account": "primary",
@@ -50,7 +50,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-24T20:52:50Z",
+  "updated_at": "2026-12-24T20:52:51Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -21267,12 +21267,12 @@
     "7722735491317009694": {
       "destinations": {
         "instagram": {
-          "attempts": 1,
-          "last_error": "resumable upload failed: HTTPError: HTTP Error 400: Bad Request",
+          "attempts": 2,
+          "last_error": null,
           "published_at": null,
           "remote_id": null,
-          "started_at": "2026-12-24T15:43:00Z",
-          "status": "failed",
+          "started_at": "2026-12-24T20:52:51Z",
+          "status": "publishing",
           "url": null
         },
         "snapchat": {
