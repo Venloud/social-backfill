@@ -50,7 +50,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-24T20:52:47Z",
+  "updated_at": "2026-12-24T20:52:50Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -21299,8 +21299,8 @@
         }
       },
       "media": {
-        "attempts": 1,
-        "downloaded_at": "2026-12-24T15:42:49Z",
+        "attempts": 2,
+        "downloaded_at": "2026-12-24T20:52:50Z",
         "info": {
           "audio": true,
           "audio_codec": "aac",
