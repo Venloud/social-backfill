@@ -41,7 +41,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-25T15:43:20Z",
+  "updated_at": "2026-12-25T15:43:24Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -4011,7 +4011,7 @@
         }
       },
       "media": {
-        "attempts": 43,
+        "attempts": 44,
         "downloaded_at": "2026-10-22T13:12:57Z",
         "info": null,
         "last_error": "ERROR: [TikTok] 7693935976359513358: Your IP address is blocked from accessing this post",
