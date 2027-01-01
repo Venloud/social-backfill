@@ -39,7 +39,7 @@
   "publish_pacing": {
     "instagram": {
       "last_source_account": "primary",
-      "next_attempt_at": 1798800330.3121812
+      "next_attempt_at": 1798829186.7733095
     },
     "youtube": {
       "last_source_account": "primary",
@@ -47,7 +47,7 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:46:25Z",
+  "updated_at": "2027-01-01T17:46:26Z",
   "videos": {
     "7693026624211569934": {
       "destinations": {
@@ -23955,11 +23955,12 @@
     "7725676853670808846": {
       "destinations": {
         "instagram": {
-          "attempts": 0,
+          "attempts": 1,
           "last_error": null,
           "published_at": null,
           "remote_id": null,
-          "status": "pending",
+          "started_at": "2027-01-01T17:46:26Z",
+          "status": "publishing",
           "url": null
         },
         "snapchat": {
